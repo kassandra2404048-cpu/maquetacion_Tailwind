@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maquetacion con Tailwind - Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body class="bg-[purple] font-sans p-8 text-slate-800">
+
+  <div class="max-w-[1400px] mx-auto space-y-8">
+    
+    <div>
+      <h1 class="text-2xl font-bold text-white">Dashboard</h1>
+      <p class="text-sm text-slate-50">Welcome, Admin.</p>
+    </div>
+
+    <div class="grid grid-cols-4 gap-6">
+      
+      <div class="bg-white py-8 px-5 rounded-2xl border border-slate-100 shadow-sm relative">
+        <div class="flex justify-between items-start">
+          <span class="text-slate-400 text-sm font-medium">Usuarios Totales</span>
+          <span class="bg-[purple] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">+12%</span>
+        </div>
+        <div class="mt-5">
+          <span class="text-3xl font-bold text-slate-900">8,249</span>
+          <p class="text-slate-400 text-xs mt-1">Aumentó 1,093 esta semana</p>
+        </div>
+      </div>
+
+      <div class="bg-white py-8 px-5 rounded-2xl border border-slate-100 shadow-sm relative">
+        <div class="flex justify-between items-start">
+          <span class="text-slate-400 text-sm font-medium">Ingresos</span>
+          <span class="bg-[purple] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">+8%</span>
+        </div>
+        <div class="mt-5">
+          <span class="text-3xl font-bold text-slate-900">$24,780</span>
+          <p class="text-slate-400 text-xs mt-1">$2,567 más que el mes pasado</p>
+        </div>
+      </div>
+
+      <div class="bg-white py-8 px-5 rounded-2xl border border-slate-100 shadow-sm relative">
+        <div class="flex justify-between items-start">
+          <span class="text-slate-400 text-sm font-medium">Sesiones Activas</span>
+          <span class="bg-[purple] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">-3%</span>
+        </div>
+        <div class="mt-5">
+          <span class="text-3xl font-bold text-slate-900">1,342</span>
+          <p class="text-slate-400 text-xs mt-1">42 menos que ayer</p>
+        </div>
+      </div>
+
+      <div class="bg-white py-8 px-5 rounded-2xl border border-slate-100 shadow-sm relative">
+        <div class="flex justify-between items-start">
+          <span class="text-slate-400 text-sm font-medium">Tasa de Conversión</span>
+          <span class="bg-[purple] text-white text-xs font-bold px-2.5 py-0.5 rounded-full">+5%</span>
+        </div>
+        <div class="mt-5">
+          <span class="text-3xl font-bold text-slate-900">24.8%</span>
+          <p class="text-slate-400 text-xs mt-1">1.2% más que el promedio</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="grid grid-cols-2 gap-6">
+      
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-4">Crecimiento de Usuarios</h2>
+        <div class="h-[350px] w-full">
+          <canvas id="lineChart"></canvas>
+        </div>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+        <h2 class="text-lg font-bold text-slate-900 mb-4">Ingresos Mensuales</h2>
+        <div class="h-[350px] w-full">
+          <canvas id="barChart"></canvas>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</body>
+</html>
